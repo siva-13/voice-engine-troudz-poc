@@ -1,0 +1,1 @@
+// JavaScript content is embedded in the HTML file for simplicity
